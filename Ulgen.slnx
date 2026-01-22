@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="Ulgen.Api/Ulgen.Api.csproj" />
+  <Project Path="Ulgen.Benchmarks/Ulgen.Benchmarks.csproj" Id="70dedae6-0bc7-4283-a5ad-81e3a30c65d4" />
+  <Project Path="Ulgen.Core.Application/Ulgen.Core.Application.csproj" Id="ce543295-a596-4522-954a-59f958a5817f" />
+  <Project Path="Ulgen.Core.Domain/Ulgen.Core.Domain.csproj" />
+  <Project Path="Ulgen.Infra.Data/Ulgen.Infra.Data.csproj" Id="6995256c-0468-4356-b508-799e58cf73dc" />
+  <Project Path="Ulgen.Tests/Ulgen.Tests.csproj" Id="3181f9e2-efa3-4a7c-a6a2-fee92052e887" />
+</Solution>

@@ -1,0 +1,302 @@
+// Validating benchmarks:
+// ***** BenchmarkRunner: Start   *****
+// ***** Found 2 benchmark(s) in total *****
+// ***** Building 1 exe(s) in Parallel: Start   *****
+// start dotnet  restore --nodeReuse:false /p:UseSharedCompilation=false /p:Deterministic=true /p:Optimize=true /p:ArtifactsPath="D:\Ulgen\Ulgen.Benchmarks\bin\Release\net10.0\Ulgen.Benchmarks-DefaultJob-1/" /p:OutDir="D:\Ulgen\Ulgen.Benchmarks\bin\Release\net10.0\Ulgen.Benchmarks-DefaultJob-1\bin\Release\net10.0/" /p:OutputPath="D:\Ulgen\Ulgen.Benchmarks\bin\Release\net10.0\Ulgen.Benchmarks-DefaultJob-1\bin\Release\net10.0/" /p:PublishDir="D:\Ulgen\Ulgen.Benchmarks\bin\Release\net10.0\Ulgen.Benchmarks-DefaultJob-1\publish/" in D:\Ulgen\Ulgen.Benchmarks\bin\Release\net10.0\Ulgen.Benchmarks-DefaultJob-1
+// command took 0.9 sec and exited with 0
+// start dotnet  build -c Release --no-restore --nodeReuse:false /p:UseSharedCompilation=false /p:Deterministic=true /p:Optimize=true /p:ArtifactsPath="D:\Ulgen\Ulgen.Benchmarks\bin\Release\net10.0\Ulgen.Benchmarks-DefaultJob-1/" /p:OutDir="D:\Ulgen\Ulgen.Benchmarks\bin\Release\net10.0\Ulgen.Benchmarks-DefaultJob-1\bin\Release\net10.0/" /p:OutputPath="D:\Ulgen\Ulgen.Benchmarks\bin\Release\net10.0\Ulgen.Benchmarks-DefaultJob-1\bin\Release\net10.0/" /p:PublishDir="D:\Ulgen\Ulgen.Benchmarks\bin\Release\net10.0\Ulgen.Benchmarks-DefaultJob-1\publish/" --output "D:\Ulgen\Ulgen.Benchmarks\bin\Release\net10.0\Ulgen.Benchmarks-DefaultJob-1\bin\Release\net10.0/" in D:\Ulgen\Ulgen.Benchmarks\bin\Release\net10.0\Ulgen.Benchmarks-DefaultJob-1
+// command took 8.56 sec and exited with 0
+// ***** Done, took 00:00:09 (9.52 sec)   *****
+// Found 2 benchmarks:
+//   TokenizerBenchmark.StandardSplit_WithNGrams: DefaultJob
+//   TokenizerBenchmark.FastTokenizer_NGrams: DefaultJob
+
+Setup power plan (GUID: 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c FriendlyName: Yüksek performans)
+// **************************
+// Benchmark: TokenizerBenchmark.StandardSplit_WithNGrams: DefaultJob
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Ulgen.Benchmarks-DefaultJob-1.dll --anonymousPipes 1672 1660 --benchmarkName Ulgen.Benchmarks.TokenizerBenchmark.StandardSplit_WithNGrams --job Default --benchmarkId 0 in D:\Ulgen\Ulgen.Benchmarks\bin\Release\net10.0\Ulgen.Benchmarks-DefaultJob-1\bin\Release\net10.0
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.15.8
+// Runtime=.NET 10.0.1 (10.0.1, 10.0.125.57005), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: DefaultJob
+
+OverheadJitting  1: 1 op, 130300.00 ns, 130.3000 us/op
+WorkloadJitting  1: 1 op, 4043000.00 ns, 4.0430 ms/op
+
+OverheadJitting  2: 16 op, 234800.00 ns, 14.6750 us/op
+WorkloadJitting  2: 16 op, 24498500.00 ns, 1.5312 ms/op
+
+WorkloadPilot    1: 16 op, 21233700.00 ns, 1.3271 ms/op
+WorkloadPilot    2: 32 op, 39176400.00 ns, 1.2243 ms/op
+WorkloadPilot    3: 64 op, 76532400.00 ns, 1.1958 ms/op
+WorkloadPilot    4: 128 op, 197826000.00 ns, 1.5455 ms/op
+WorkloadPilot    5: 256 op, 130422500.00 ns, 509.4629 us/op
+WorkloadPilot    6: 512 op, 249648100.00 ns, 487.5939 us/op
+WorkloadPilot    7: 1024 op, 512493000.00 ns, 500.4814 us/op
+
+OverheadWarmup   1: 1024 op, 3600.00 ns, 3.5156 ns/op
+OverheadWarmup   2: 1024 op, 1900.00 ns, 1.8555 ns/op
+OverheadWarmup   3: 1024 op, 1800.00 ns, 1.7578 ns/op
+OverheadWarmup   4: 1024 op, 2300.00 ns, 2.2461 ns/op
+OverheadWarmup   5: 1024 op, 1800.00 ns, 1.7578 ns/op
+OverheadWarmup   6: 1024 op, 2400.00 ns, 2.3438 ns/op
+OverheadWarmup   7: 1024 op, 1800.00 ns, 1.7578 ns/op
+
+OverheadActual   1: 1024 op, 1800.00 ns, 1.7578 ns/op
+OverheadActual   2: 1024 op, 1800.00 ns, 1.7578 ns/op
+OverheadActual   3: 1024 op, 1900.00 ns, 1.8555 ns/op
+OverheadActual   4: 1024 op, 1800.00 ns, 1.7578 ns/op
+OverheadActual   5: 1024 op, 1800.00 ns, 1.7578 ns/op
+OverheadActual   6: 1024 op, 1900.00 ns, 1.8555 ns/op
+OverheadActual   7: 1024 op, 2400.00 ns, 2.3438 ns/op
+OverheadActual   8: 1024 op, 2200.00 ns, 2.1484 ns/op
+OverheadActual   9: 1024 op, 2400.00 ns, 2.3438 ns/op
+OverheadActual  10: 1024 op, 2000.00 ns, 1.9531 ns/op
+OverheadActual  11: 1024 op, 2000.00 ns, 1.9531 ns/op
+OverheadActual  12: 1024 op, 1900.00 ns, 1.8555 ns/op
+OverheadActual  13: 1024 op, 1900.00 ns, 1.8555 ns/op
+OverheadActual  14: 1024 op, 1900.00 ns, 1.8555 ns/op
+OverheadActual  15: 1024 op, 1900.00 ns, 1.8555 ns/op
+OverheadActual  16: 1024 op, 1900.00 ns, 1.8555 ns/op
+OverheadActual  17: 1024 op, 1800.00 ns, 1.7578 ns/op
+OverheadActual  18: 1024 op, 1900.00 ns, 1.8555 ns/op
+OverheadActual  19: 1024 op, 1800.00 ns, 1.7578 ns/op
+
+WorkloadWarmup   1: 1024 op, 502117000.00 ns, 490.3486 us/op
+WorkloadWarmup   2: 1024 op, 500522700.00 ns, 488.7917 us/op
+WorkloadWarmup   3: 1024 op, 498796600.00 ns, 487.1061 us/op
+WorkloadWarmup   4: 1024 op, 509129000.00 ns, 497.1963 us/op
+WorkloadWarmup   5: 1024 op, 510683300.00 ns, 498.7142 us/op
+WorkloadWarmup   6: 1024 op, 513987100.00 ns, 501.9405 us/op
+WorkloadWarmup   7: 1024 op, 497801800.00 ns, 486.1346 us/op
+WorkloadWarmup   8: 1024 op, 500308500.00 ns, 488.5825 us/op
+WorkloadWarmup   9: 1024 op, 499820500.00 ns, 488.1060 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 1024 op, 507994800.00 ns, 496.0887 us/op
+WorkloadActual   2: 1024 op, 502734500.00 ns, 490.9517 us/op
+WorkloadActual   3: 1024 op, 506575700.00 ns, 494.7028 us/op
+WorkloadActual   4: 1024 op, 504474500.00 ns, 492.6509 us/op
+WorkloadActual   5: 1024 op, 503101400.00 ns, 491.3100 us/op
+WorkloadActual   6: 1024 op, 505984400.00 ns, 494.1254 us/op
+WorkloadActual   7: 1024 op, 505499200.00 ns, 493.6516 us/op
+WorkloadActual   8: 1024 op, 506148000.00 ns, 494.2852 us/op
+WorkloadActual   9: 1024 op, 503515600.00 ns, 491.7145 us/op
+WorkloadActual  10: 1024 op, 506133400.00 ns, 494.2709 us/op
+WorkloadActual  11: 1024 op, 505254500.00 ns, 493.4126 us/op
+WorkloadActual  12: 1024 op, 503213300.00 ns, 491.4192 us/op
+WorkloadActual  13: 1024 op, 505594400.00 ns, 493.7445 us/op
+WorkloadActual  14: 1024 op, 502508500.00 ns, 490.7310 us/op
+WorkloadActual  15: 1024 op, 506804200.00 ns, 494.9260 us/op
+
+// AfterActualRun
+WorkloadResult   1: 1024 op, 507992900.00 ns, 496.0868 us/op
+WorkloadResult   2: 1024 op, 502732600.00 ns, 490.9498 us/op
+WorkloadResult   3: 1024 op, 506573800.00 ns, 494.7010 us/op
+WorkloadResult   4: 1024 op, 504472600.00 ns, 492.6490 us/op
+WorkloadResult   5: 1024 op, 503099500.00 ns, 491.3081 us/op
+WorkloadResult   6: 1024 op, 505982500.00 ns, 494.1235 us/op
+WorkloadResult   7: 1024 op, 505497300.00 ns, 493.6497 us/op
+WorkloadResult   8: 1024 op, 506146100.00 ns, 494.2833 us/op
+WorkloadResult   9: 1024 op, 503513700.00 ns, 491.7126 us/op
+WorkloadResult  10: 1024 op, 506131500.00 ns, 494.2690 us/op
+WorkloadResult  11: 1024 op, 505252600.00 ns, 493.4107 us/op
+WorkloadResult  12: 1024 op, 503211400.00 ns, 491.4174 us/op
+WorkloadResult  13: 1024 op, 505592500.00 ns, 493.7427 us/op
+WorkloadResult  14: 1024 op, 502506600.00 ns, 490.7291 us/op
+WorkloadResult  15: 1024 op, 506802300.00 ns, 494.9241 us/op
+// GC:  122 60 0 2050023424 1024
+// Threading:  0 0 1024
+
+// AfterAll
+// Benchmark Process 28652 has exited with code 0.
+
+Mean = 493.197 μs, StdErr = 0.424 μs (0.09%), N = 15, StdDev = 1.641 μs
+Min = 490.729 μs, Q1 = 491.565 μs, Median = 493.650 μs, Q3 = 494.276 μs, Max = 496.087 μs
+IQR = 2.711 μs, LowerFence = 487.498 μs, UpperFence = 498.343 μs
+ConfidenceInterval = [491.443 μs; 494.952 μs] (CI 99.9%), Margin = 1.755 μs (0.36% of Mean)
+Skewness = -0.09, Kurtosis = 1.63, MValue = 2
+
+// ** Remained 1 (%50,0) benchmark(s) to run. Estimated finish 2026-01-06 23:27 (0h 0m from now) **
+Setup power plan (GUID: 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c FriendlyName: Yüksek performans)
+// **************************
+// Benchmark: TokenizerBenchmark.FastTokenizer_NGrams: DefaultJob
+// *** Execute ***
+// Launch: 1 / 1
+// Execute: dotnet Ulgen.Benchmarks-DefaultJob-1.dll --anonymousPipes 1712 1676 --benchmarkName Ulgen.Benchmarks.TokenizerBenchmark.FastTokenizer_NGrams --job Default --benchmarkId 1 in D:\Ulgen\Ulgen.Benchmarks\bin\Release\net10.0\Ulgen.Benchmarks-DefaultJob-1\bin\Release\net10.0
+// BeforeAnythingElse
+
+// Benchmark Process Environment Information:
+// BenchmarkDotNet v0.15.8
+// Runtime=.NET 10.0.1 (10.0.1, 10.0.125.57005), X64 RyuJIT x86-64-v3
+// GC=Concurrent Workstation
+// HardwareIntrinsics=AVX2+BMI1+BMI2+F16C+FMA+LZCNT+MOVBE,AVX,SSE3+SSSE3+SSE4.1+SSE4.2+POPCNT,X86Base+SSE+SSE2,AES+PCLMUL VectorSize=256
+// Job: DefaultJob
+
+OverheadJitting  1: 1 op, 135500.00 ns, 135.5000 us/op
+WorkloadJitting  1: 1 op, 3587000.00 ns, 3.5870 ms/op
+
+OverheadJitting  2: 16 op, 237000.00 ns, 14.8125 us/op
+WorkloadJitting  2: 16 op, 6515000.00 ns, 407.1875 us/op
+
+WorkloadPilot    1: 16 op, 5966300.00 ns, 372.8938 us/op
+WorkloadPilot    2: 32 op, 11674900.00 ns, 364.8406 us/op
+WorkloadPilot    3: 64 op, 28349800.00 ns, 442.9656 us/op
+WorkloadPilot    4: 128 op, 46879200.00 ns, 366.2438 us/op
+WorkloadPilot    5: 256 op, 68281700.00 ns, 266.7254 us/op
+WorkloadPilot    6: 512 op, 107218000.00 ns, 209.4102 us/op
+WorkloadPilot    7: 1024 op, 216972300.00 ns, 211.8870 us/op
+WorkloadPilot    8: 2048 op, 435042700.00 ns, 212.4232 us/op
+WorkloadPilot    9: 4096 op, 867900500.00 ns, 211.8898 us/op
+
+OverheadWarmup   1: 4096 op, 7500.00 ns, 1.8311 ns/op
+OverheadWarmup   2: 4096 op, 6000.00 ns, 1.4648 ns/op
+OverheadWarmup   3: 4096 op, 6100.00 ns, 1.4893 ns/op
+OverheadWarmup   4: 4096 op, 6200.00 ns, 1.5137 ns/op
+OverheadWarmup   5: 4096 op, 6100.00 ns, 1.4893 ns/op
+OverheadWarmup   6: 4096 op, 6200.00 ns, 1.5137 ns/op
+OverheadWarmup   7: 4096 op, 6200.00 ns, 1.5137 ns/op
+
+OverheadActual   1: 4096 op, 6200.00 ns, 1.5137 ns/op
+OverheadActual   2: 4096 op, 7700.00 ns, 1.8799 ns/op
+OverheadActual   3: 4096 op, 6200.00 ns, 1.5137 ns/op
+OverheadActual   4: 4096 op, 6100.00 ns, 1.4893 ns/op
+OverheadActual   5: 4096 op, 6200.00 ns, 1.5137 ns/op
+OverheadActual   6: 4096 op, 6200.00 ns, 1.5137 ns/op
+OverheadActual   7: 4096 op, 6300.00 ns, 1.5381 ns/op
+OverheadActual   8: 4096 op, 6200.00 ns, 1.5137 ns/op
+OverheadActual   9: 4096 op, 6200.00 ns, 1.5137 ns/op
+OverheadActual  10: 4096 op, 7200.00 ns, 1.7578 ns/op
+OverheadActual  11: 4096 op, 6200.00 ns, 1.5137 ns/op
+OverheadActual  12: 4096 op, 6100.00 ns, 1.4893 ns/op
+OverheadActual  13: 4096 op, 6100.00 ns, 1.4893 ns/op
+OverheadActual  14: 4096 op, 7700.00 ns, 1.8799 ns/op
+OverheadActual  15: 4096 op, 7600.00 ns, 1.8555 ns/op
+OverheadActual  16: 4096 op, 6200.00 ns, 1.5137 ns/op
+OverheadActual  17: 4096 op, 6100.00 ns, 1.4893 ns/op
+
+WorkloadWarmup   1: 4096 op, 874828600.00 ns, 213.5812 us/op
+WorkloadWarmup   2: 4096 op, 869335400.00 ns, 212.2401 us/op
+WorkloadWarmup   3: 4096 op, 866975600.00 ns, 211.6640 us/op
+WorkloadWarmup   4: 4096 op, 868941100.00 ns, 212.1438 us/op
+WorkloadWarmup   5: 4096 op, 867549500.00 ns, 211.8041 us/op
+WorkloadWarmup   6: 4096 op, 872899700.00 ns, 213.1103 us/op
+WorkloadWarmup   7: 4096 op, 871201900.00 ns, 212.6958 us/op
+
+// BeforeActualRun
+WorkloadActual   1: 4096 op, 868253800.00 ns, 211.9760 us/op
+WorkloadActual   2: 4096 op, 859384200.00 ns, 209.8106 us/op
+WorkloadActual   3: 4096 op, 873313000.00 ns, 213.2112 us/op
+WorkloadActual   4: 4096 op, 861053200.00 ns, 210.2181 us/op
+WorkloadActual   5: 4096 op, 868862800.00 ns, 212.1247 us/op
+WorkloadActual   6: 4096 op, 867151900.00 ns, 211.7070 us/op
+WorkloadActual   7: 4096 op, 868276800.00 ns, 211.9816 us/op
+WorkloadActual   8: 4096 op, 857163000.00 ns, 209.2683 us/op
+WorkloadActual   9: 4096 op, 853479700.00 ns, 208.3691 us/op
+WorkloadActual  10: 4096 op, 858577600.00 ns, 209.6137 us/op
+WorkloadActual  11: 4096 op, 855074300.00 ns, 208.7584 us/op
+WorkloadActual  12: 4096 op, 871687000.00 ns, 212.8142 us/op
+WorkloadActual  13: 4096 op, 861265600.00 ns, 210.2699 us/op
+WorkloadActual  14: 4096 op, 858782900.00 ns, 209.6638 us/op
+WorkloadActual  15: 4096 op, 863859700.00 ns, 210.9032 us/op
+
+// AfterActualRun
+WorkloadResult   1: 4096 op, 868247600.00 ns, 211.9745 us/op
+WorkloadResult   2: 4096 op, 859378000.00 ns, 209.8091 us/op
+WorkloadResult   3: 4096 op, 873306800.00 ns, 213.2097 us/op
+WorkloadResult   4: 4096 op, 861047000.00 ns, 210.2166 us/op
+WorkloadResult   5: 4096 op, 868856600.00 ns, 212.1232 us/op
+WorkloadResult   6: 4096 op, 867145700.00 ns, 211.7055 us/op
+WorkloadResult   7: 4096 op, 868270600.00 ns, 211.9801 us/op
+WorkloadResult   8: 4096 op, 857156800.00 ns, 209.2668 us/op
+WorkloadResult   9: 4096 op, 853473500.00 ns, 208.3676 us/op
+WorkloadResult  10: 4096 op, 858571400.00 ns, 209.6122 us/op
+WorkloadResult  11: 4096 op, 855068100.00 ns, 208.7569 us/op
+WorkloadResult  12: 4096 op, 871680800.00 ns, 212.8127 us/op
+WorkloadResult  13: 4096 op, 861259400.00 ns, 210.2684 us/op
+WorkloadResult  14: 4096 op, 858776700.00 ns, 209.6623 us/op
+WorkloadResult  15: 4096 op, 863853500.00 ns, 210.9017 us/op
+// GC:  0 0 0 0 4096
+// Threading:  0 0 4096
+
+// AfterAll
+// Benchmark Process 17576 has exited with code 0.
+
+Mean = 210.711 μs, StdErr = 0.389 μs (0.18%), N = 15, StdDev = 1.508 μs
+Min = 208.368 μs, Q1 = 209.637 μs, Median = 210.268 μs, Q3 = 211.977 μs, Max = 213.210 μs
+IQR = 2.340 μs, LowerFence = 206.127 μs, UpperFence = 215.487 μs
+ConfidenceInterval = [209.099 μs; 212.323 μs] (CI 99.9%), Margin = 1.612 μs (0.77% of Mean)
+Skewness = 0.12, Kurtosis = 1.56, MValue = 2
+
+// ** Remained 0 (%0,0) benchmark(s) to run. Estimated finish 2026-01-06 23:27 (0h 0m from now) **
+Successfully reverted power plan (GUID: 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c FriendlyName: Yüksek performans)
+// ***** BenchmarkRunner: Finish  *****
+
+// * Export *
+  BenchmarkDotNet.Artifacts\results\Ulgen.Benchmarks.TokenizerBenchmark-report.csv
+  BenchmarkDotNet.Artifacts\results\Ulgen.Benchmarks.TokenizerBenchmark-report-github.md
+  BenchmarkDotNet.Artifacts\results\Ulgen.Benchmarks.TokenizerBenchmark-report.html
+
+// * Detailed results *
+TokenizerBenchmark.FastTokenizer_NGrams: DefaultJob
+Runtime = .NET 10.0.1 (10.0.1, 10.0.125.57005), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 210.711 μs, StdErr = 0.389 μs (0.18%), N = 15, StdDev = 1.508 μs
+Min = 208.368 μs, Q1 = 209.637 μs, Median = 210.268 μs, Q3 = 211.977 μs, Max = 213.210 μs
+IQR = 2.340 μs, LowerFence = 206.127 μs, UpperFence = 215.487 μs
+ConfidenceInterval = [209.099 μs; 212.323 μs] (CI 99.9%), Margin = 1.612 μs (0.77% of Mean)
+Skewness = 0.12, Kurtosis = 1.56, MValue = 2
+-------------------- Histogram --------------------
+[207.565 μs ; 214.012 μs) | @@@@@@@@@@@@@@@
+---------------------------------------------------
+
+TokenizerBenchmark.StandardSplit_WithNGrams: DefaultJob
+Runtime = .NET 10.0.1 (10.0.1, 10.0.125.57005), X64 RyuJIT x86-64-v3; GC = Concurrent Workstation
+Mean = 493.197 μs, StdErr = 0.424 μs (0.09%), N = 15, StdDev = 1.641 μs
+Min = 490.729 μs, Q1 = 491.565 μs, Median = 493.650 μs, Q3 = 494.276 μs, Max = 496.087 μs
+IQR = 2.711 μs, LowerFence = 487.498 μs, UpperFence = 498.343 μs
+ConfidenceInterval = [491.443 μs; 494.952 μs] (CI 99.9%), Margin = 1.755 μs (0.36% of Mean)
+Skewness = -0.09, Kurtosis = 1.63, MValue = 2
+-------------------- Histogram --------------------
+[489.856 μs ; 496.960 μs) | @@@@@@@@@@@@@@@
+---------------------------------------------------
+
+// * Summary *
+
+BenchmarkDotNet v0.15.8, Windows 10 (10.0.19045.6466/22H2/2022Update)
+AMD Ryzen 7 5700X 3.40GHz, 1 CPU, 16 logical and 8 physical cores
+.NET SDK 10.0.101
+  [Host]     : .NET 10.0.1 (10.0.1, 10.0.125.57005), X64 RyuJIT x86-64-v3
+  DefaultJob : .NET 10.0.1 (10.0.1, 10.0.125.57005), X64 RyuJIT x86-64-v3
+
+
+| Method                   | Mean     | Error   | StdDev  | Ratio | Gen0     | Gen1    | Allocated | Alloc Ratio |
+|------------------------- |---------:|--------:|--------:|------:|---------:|--------:|----------:|------------:|
+| FastTokenizer_NGrams     | 210.7 μs | 1.61 μs | 1.51 μs |  0.43 |        - |       - |         - |        0.00 |
+| StandardSplit_WithNGrams | 493.2 μs | 1.75 μs | 1.64 μs |  1.00 | 119.1406 | 58.5938 | 2001976 B |        1.00 |
+
+// * Legends *
+  Mean        : Arithmetic mean of all measurements
+  Error       : Half of 99.9% confidence interval
+  StdDev      : Standard deviation of all measurements
+  Ratio       : Mean of the ratio distribution ([Current]/[Baseline])
+  Gen0        : GC Generation 0 collects per 1000 operations
+  Gen1        : GC Generation 1 collects per 1000 operations
+  Allocated   : Allocated memory per single operation (managed only, inclusive, 1KB = 1024B)
+  Alloc Ratio : Allocated memory ratio distribution ([Current]/[Baseline])
+  1 μs        : 1 Microsecond (0.000001 sec)
+
+// * Diagnostic Output - MemoryDiagnoser *
+
+
+// ***** BenchmarkRunner: End *****
+Run time: 00:00:36 (36.34 sec), executed benchmarks: 2
+
+Global total time: 00:00:46 (46.2 sec), executed benchmarks: 2
+// * Artifacts cleanup *
+Artifacts cleanup is finished

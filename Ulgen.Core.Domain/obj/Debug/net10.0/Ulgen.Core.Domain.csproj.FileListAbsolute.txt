@@ -1,0 +1,11 @@
+D:\Ulgen\Ulgen.Core.Domain\bin\Debug\net10.0\Ulgen.Core.Domain.deps.json
+D:\Ulgen\Ulgen.Core.Domain\bin\Debug\net10.0\Ulgen.Core.Domain.dll
+D:\Ulgen\Ulgen.Core.Domain\bin\Debug\net10.0\Ulgen.Core.Domain.pdb
+D:\Ulgen\Ulgen.Core.Domain\obj\Debug\net10.0\Ulgen.Core.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Ulgen\Ulgen.Core.Domain\obj\Debug\net10.0\Ulgen.Core.Domain.AssemblyInfoInputs.cache
+D:\Ulgen\Ulgen.Core.Domain\obj\Debug\net10.0\Ulgen.Core.Domain.AssemblyInfo.cs
+D:\Ulgen\Ulgen.Core.Domain\obj\Debug\net10.0\Ulgen.Core.Domain.csproj.CoreCompileInputs.cache
+D:\Ulgen\Ulgen.Core.Domain\obj\Debug\net10.0\Ulgen.Core.Domain.dll
+D:\Ulgen\Ulgen.Core.Domain\obj\Debug\net10.0\refint\Ulgen.Core.Domain.dll
+D:\Ulgen\Ulgen.Core.Domain\obj\Debug\net10.0\Ulgen.Core.Domain.pdb
+D:\Ulgen\Ulgen.Core.Domain\obj\Debug\net10.0\ref\Ulgen.Core.Domain.dll

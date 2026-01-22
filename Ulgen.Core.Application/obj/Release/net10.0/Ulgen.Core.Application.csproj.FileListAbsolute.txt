@@ -1,0 +1,15 @@
+D:\Ulgen\Ulgen.Core.Application\bin\Release\net10.0\Ulgen.Core.Application.deps.json
+D:\Ulgen\Ulgen.Core.Application\bin\Release\net10.0\Ulgen.Core.Application.dll
+D:\Ulgen\Ulgen.Core.Application\bin\Release\net10.0\Ulgen.Core.Application.pdb
+D:\Ulgen\Ulgen.Core.Application\bin\Release\net10.0\Ulgen.Core.Domain.dll
+D:\Ulgen\Ulgen.Core.Application\bin\Release\net10.0\Ulgen.Core.Domain.pdb
+D:\Ulgen\Ulgen.Core.Application\obj\Release\net10.0\Ulgen.Core.Application.csproj.AssemblyReference.cache
+D:\Ulgen\Ulgen.Core.Application\obj\Release\net10.0\Ulgen.Core.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\Ulgen\Ulgen.Core.Application\obj\Release\net10.0\Ulgen.Core.Application.AssemblyInfoInputs.cache
+D:\Ulgen\Ulgen.Core.Application\obj\Release\net10.0\Ulgen.Core.Application.AssemblyInfo.cs
+D:\Ulgen\Ulgen.Core.Application\obj\Release\net10.0\Ulgen.Core.Application.csproj.CoreCompileInputs.cache
+D:\Ulgen\Ulgen.Core.Application\obj\Release\net10.0\Ulgen.Co.7B059B39.Up2Date
+D:\Ulgen\Ulgen.Core.Application\obj\Release\net10.0\Ulgen.Core.Application.dll
+D:\Ulgen\Ulgen.Core.Application\obj\Release\net10.0\refint\Ulgen.Core.Application.dll
+D:\Ulgen\Ulgen.Core.Application\obj\Release\net10.0\Ulgen.Core.Application.pdb
+D:\Ulgen\Ulgen.Core.Application\obj\Release\net10.0\ref\Ulgen.Core.Application.dll

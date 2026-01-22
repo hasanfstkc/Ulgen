@@ -1,0 +1,156 @@
+{
+  "version": "1.6",
+  "core": {
+    "start_when_program_starts": false,
+    "allowed_languages": [ "tr", "tr-TR", "en", "en-US" ],
+    "fallback_first_seen_year": 2000,
+    "use_conditional_requests": true
+  },
+  "formats": {
+    "enabled": [ "html", "pdf", "img" ],
+    "preview_fetch_bytes": 4096,
+    "pdf_limits": {
+      "max_pdf_bytes": 20000000,
+      "allowed_mime_types": [ "application/pdf" ]
+    },
+    "image_limits": {
+      "allowed_mime_types": [ "image/jpeg", "image/png", "image/webp" ],
+      "max_image_bytes": 8000000
+    }
+  },
+  "performance": {
+    "max_concurrent_fetches": 20,
+    "max_requests_per_minute_per_domain": 30
+  },
+  "hashing": {
+    "hash_algorithm": "SHA-256",
+    "hash_salt_env_var": "2XULGEN_HASH_SALT"
+  },
+  "source_types": {
+    "official": { "base_reliability": 0.9 },
+    "encyclopedic": { "base_reliability": 0.6 },
+    "forum": { "base_reliability": 0.35 },
+    "blog": { "base_reliability": 0.3 },
+    "personal_site": { "base_reliability": 0.25 }
+  },
+  "entity_types": {
+    "allowed": [
+      "Person",
+      "Organization",
+      "Product",
+      "Brand",
+      "Vehicle",
+      "Aircraft",
+      "Vessel",
+      "Flight",
+      "FlightEvent",
+      "Location",
+      "Concept",
+      "Issue",
+      "Category",
+      "AnonymousActor",
+      "WeaponSystem",
+      "MilitaryUnit",
+      "GovernmentBody",
+      "Technology",
+      "Project",
+      "Event",
+      "GeopoliticalRegion"
+    ]
+  },
+  "fact_classes": {
+    "anchor_fact": {
+      "ignore_time": true,
+      "allowed_keys": [
+        "OfficialName",
+        "KnownAs",
+        "FoundedYear",
+        "Country",
+        "Sector",
+        "Website",
+        "IcaoCode",
+        "Headquarters",
+        "ParentEntity",
+        "StockSymbol",
+        "TaxNumber",
+        "FoundationDate",
+        "TailNumber",
+        "Manufacturer"
+      ]
+    },
+    "event_fact": {
+      "ignore_time": false,
+      "allowed_keys": [ "Location", "InvolvedActors", "Status", "ImpactScore", "SourceUrl" ]
+    }
+  },
+  "sources": {
+    "seeds": [
+      {
+        "name": "Wikipedia",
+        "type": "encyclopedic",
+        "domains": [ "wikipedia.org" ],
+        "entry_urls": [ "https://tr.wikipedia.org/wiki/Anasayfa", "https://en.wikipedia.org/wiki/Main_Page" ]
+      },
+      {
+        "name": "Reddit",
+        "type": "social_forum",
+        "domains": [ "reddit.com" ],
+        "entry_urls": [ "https://www.reddit.com/r/technology/", "https://www.reddit.com/r/worldnews/", "https://www.reddit.com/r/economy/" ]
+      },
+      {
+        "name": "Reuters",
+        "type": "news_agency",
+        "domains": [ "reuters.com" ],
+        "entry_urls": [ "https://www.reuters.com/world/", "https://www.reuters.com/business/" ]
+      },
+      {
+        "name": "Anadolu Ajansı",
+        "type": "news_agency",
+        "domains": [ "aa.com.tr" ],
+        "entry_urls": [ "https://www.aa.com.tr/tr/gundem", "https://www.aa.com.tr/tr/ekonomi" ]
+      },
+      {
+        "name": "Arxiv",
+        "type": "academic_repository",
+        "domains": [ "arxiv.org" ],
+        "entry_urls": [ "https://arxiv.org/list/cs/new" ]
+      },
+      {
+        "name": "Resmi Gazete",
+        "type": "government_official",
+        "domains": [ "resmigazete.gov.tr" ],
+        "entry_urls": [ "https://www.resmigazete.gov.tr/" ]
+      },
+      {
+        "name": "GitHub Trending",
+        "type": "technical_repo",
+        "domains": [ "github.com" ],
+        "entry_urls": [ "https://github.com/trending" ]
+      }
+    ]
+  },
+  "ontology_seeding": {
+    "enabled": true,
+    "concept_entity_type": "Concept",
+    "issue_entity_type": "Issue",
+    "category_entity_type": "Category",
+    "controlled_vocabulary": {
+      "enabled": true,
+      "strategy": "dictionary_first_then_similarity",
+      "similarity_config": {
+        "min_score": 0.85,
+        "algorithm": "Levenshtein"
+      },
+      "synonym_predicate": "HAS_SYNONYM",
+      "is_a_predicate": "IS_A",
+      "canonical_name_key": "CanonicalName",
+      "alias_key": "Alias"
+    }
+  },
+  "identification_rules": {
+    "issue_identifiers": [ "kriz", "crisis", "problem", "hata", "error", "conflict", "çatışma", "enflasyon", "inflation", "risk", "tehdit", "threat", "vulnerability", "zafiyet", "deficit", "açık", "recession", "durgunluk", "stagnation", "instability", "istikrarsızlık", "corruption", "yolsuzluk", "poverty", "yoksulluk" ],
+    "concept_identifiers": [ "teori", "theory", "yasa", "law", "system", "sistem", "methodology", "metodoloji", "paradigm", "paradigma", "framework", "ideology", "ideoloji", "philosophy", "felsefe", "doctrine", "doktrin", "principle", "prensip", "approach", "yaklaşım", "mechanism", "mekanizma", "algorithm", "algoritma" ],
+    "category_identifiers": [ "sector", "sektör", "field", "alan", "industry", "sanayi", "department", "departman", "branch", "branş", "discipline", "disiplin", "segment", "segment", "vertical", "dikey", "domain", "etki alanı", "unit", "birim" ],
+    "organization_identifiers": [ "university", "üniversite", "foundation", "vakıf", "association", "dernek", "institute", "enstitü", "agency", "ajans", "corporation", "şirket", "holding", "group", "grup", "committee", "komite", "council", "konsey" ]
+  }
+}

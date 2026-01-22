@@ -1,0 +1,12 @@
+[
+  {
+    "ContainingType": "Ulgen.Api.Controllers.EntitiesController",
+    "Method": "Get",
+    "RelativePath": "api/Entities",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
