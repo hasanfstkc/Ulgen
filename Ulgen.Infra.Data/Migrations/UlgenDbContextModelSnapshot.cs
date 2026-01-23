@@ -137,6 +137,41 @@ namespace Ulgen.Infra.Data.Migrations
                     b.ToTable("EntityRelations");
                 });
 
+            modelBuilder.Entity("Ulgen.Core.Domain.Entities.RawLog", b =>
+                {
+                    b.Property<Guid>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("uuid");
+
+                    b.Property<DateTime>("CreatedAt")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.Property<byte[]>("RawPayload")
+                        .IsRequired()
+                        .HasColumnType("bytea");
+
+                    b.Property<string>("SourcePath")
+                        .IsRequired()
+                        .HasMaxLength(1024)
+                        .HasColumnType("character varying(1024)");
+
+                    b.Property<string>("SourceType")
+                        .IsRequired()
+                        .HasMaxLength(50)
+                        .HasColumnType("character varying(50)");
+
+                    b.Property<DateTime>("UpdatedAt")
+                        .HasColumnType("timestamp with time zone");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("CreatedAt");
+
+                    b.HasIndex("SourceType");
+
+                    b.ToTable("RawLogs", (string)null);
+                });
+
             modelBuilder.Entity("Ulgen.Core.Domain.Entities.ScrapedData", b =>
                 {
                     b.Property<Guid>("Id")

@@ -53,6 +53,7 @@ D:\Ulgen\Ulgen.Benchmarks\obj\Debug\net10.0\Ulgen.Benchmarks.GeneratedMSBuildEdi
 D:\Ulgen\Ulgen.Benchmarks\obj\Debug\net10.0\Ulgen.Benchmarks.AssemblyInfoInputs.cache
 D:\Ulgen\Ulgen.Benchmarks\obj\Debug\net10.0\Ulgen.Benchmarks.AssemblyInfo.cs
 D:\Ulgen\Ulgen.Benchmarks\obj\Debug\net10.0\Ulgen.Benchmarks.csproj.CoreCompileInputs.cache
+D:\Ulgen\Ulgen.Benchmarks\obj\Debug\net10.0\Ulgen.Benchmarks.sourcelink.json
 D:\Ulgen\Ulgen.Benchmarks\obj\Debug\net10.0\Ulgen.Be.8BF0C8A9.Up2Date
 D:\Ulgen\Ulgen.Benchmarks\obj\Debug\net10.0\Ulgen.Benchmarks.dll
 D:\Ulgen\Ulgen.Benchmarks\obj\Debug\net10.0\refint\Ulgen.Benchmarks.dll

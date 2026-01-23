@@ -17,7 +17,9 @@ public sealed record CoreSettings(
     [property: JsonPropertyName("allowed_languages")] IReadOnlyList<string> AllowedLanguages,
     [property: JsonPropertyName("fallback_first_seen_year")] int FallbackFirstSeenYear,
     [property: JsonPropertyName("use_conditional_requests")] bool UseConditionalRequests,
-    [property: JsonPropertyName("start_when_program_starts")] bool StartWhenProgramStarts
+    [property: JsonPropertyName("start_when_program_starts")] bool StartWhenProgramStarts,
+    [property: JsonPropertyName("start_when_program_starts_Files")] bool StartWhenProgramStartsFiles
+
 );
 public sealed record FormatsSettings(
     [property: JsonPropertyName("enabled")] IReadOnlyList<string> Enabled,
@@ -60,13 +62,21 @@ public sealed record EventFactSettings(
     [property: JsonPropertyName("allowed_keys")] IReadOnlyList<string> AllowedKeys
 );
 public sealed record SourcesSettings(
-    [property: JsonPropertyName("seeds")] IReadOnlyList<SeedSource> Seeds
+    [property: JsonPropertyName("seedsUrl")] IReadOnlyList<SeedSource> Seeds,
+    [property: JsonPropertyName("XmlFiles")] IReadOnlyList<XmlSource> XmlFiles
 );
 public sealed record SeedSource(
     [property: JsonPropertyName("name")] string Name,
     [property: JsonPropertyName("type")] string Type,
     [property: JsonPropertyName("domains")] IReadOnlyList<string> Domains,
     [property: JsonPropertyName("entry_urls")] IReadOnlyList<string> EntryUrls
+);
+public sealed record XmlSource(
+    [property: JsonPropertyName("name")] string Name,
+    [property: JsonPropertyName("type")] string Type,
+    [property: JsonPropertyName("path")] string Path,
+    [property: JsonPropertyName("pattern")] string Pattern,
+    [property: JsonPropertyName("id_pattern")] string IdPattern
 );
 public sealed record OntologySeedingSettings(
     [property: JsonPropertyName("enabled")] bool Enabled,

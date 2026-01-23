@@ -11,6 +11,7 @@ D:\Ulgen\Ulgen.Infra.Data\obj\Debug\net10.0\Ulgen.Infra.Data.GeneratedMSBuildEdi
 D:\Ulgen\Ulgen.Infra.Data\obj\Debug\net10.0\Ulgen.Infra.Data.AssemblyInfoInputs.cache
 D:\Ulgen\Ulgen.Infra.Data\obj\Debug\net10.0\Ulgen.Infra.Data.AssemblyInfo.cs
 D:\Ulgen\Ulgen.Infra.Data\obj\Debug\net10.0\Ulgen.Infra.Data.csproj.CoreCompileInputs.cache
+D:\Ulgen\Ulgen.Infra.Data\obj\Debug\net10.0\Ulgen.Infra.Data.sourcelink.json
 D:\Ulgen\Ulgen.Infra.Data\obj\Debug\net10.0\Ulgen.In.429D1532.Up2Date
 D:\Ulgen\Ulgen.Infra.Data\obj\Debug\net10.0\Ulgen.Infra.Data.dll
 D:\Ulgen\Ulgen.Infra.Data\obj\Debug\net10.0\refint\Ulgen.Infra.Data.dll

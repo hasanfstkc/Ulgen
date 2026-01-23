@@ -2,6 +2,7 @@
   "version": "1.6",
   "core": {
     "start_when_program_starts": false,
+    "start_when_program_starts_Files": true,
     "allowed_languages": [ "tr", "tr-TR", "en", "en-US" ],
     "fallback_first_seen_year": 2000,
     "use_conditional_requests": true
@@ -84,7 +85,7 @@
     }
   },
   "sources": {
-    "seeds": [
+    "seedsUrl": [
       {
         "name": "Wikipedia",
         "type": "encyclopedic",
@@ -126,6 +127,15 @@
         "type": "technical_repo",
         "domains": [ "github.com" ],
         "entry_urls": [ "https://github.com/trending" ]
+      }
+    ],
+    "xmlFiles": [
+      {
+        "name": "Wikipedia_Main_Dump",
+        "type": "XML_FILE",
+        "path": "/data/dumps/",
+        "pattern": "*.xml",
+        "id_pattern": "<id>(\\d+)</id>"
       }
     ]
   },

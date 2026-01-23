@@ -1,5 +1,6 @@
 ﻿using Ulgen.Core.Application.Interfaces;
-using Ulgen.Core.Application.Pipelines.Ingestion;
+using Ulgen.Core.Application.Pipelines.Ingestion.Orchestrators;
+
 namespace Ulgen.Api.HostedServices
 {
     public class SeedScrapeHostedService : BackgroundService

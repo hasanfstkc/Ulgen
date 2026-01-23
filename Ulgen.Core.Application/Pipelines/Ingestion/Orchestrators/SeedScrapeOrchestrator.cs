@@ -6,7 +6,7 @@ using Ulgen.Core.Application.Interfaces;
 using Ulgen.Core.Application.Pipelines.Ingestion.Models;
 using Ulgen.Core.Application.Services;
 using Ulgen.Core.Domain.Entities;
-namespace Ulgen.Core.Application.Pipelines.Ingestion
+namespace Ulgen.Core.Application.Pipelines.Ingestion.Orchestrators
 {
     public sealed class SeedScrapeOrchestrator
     {

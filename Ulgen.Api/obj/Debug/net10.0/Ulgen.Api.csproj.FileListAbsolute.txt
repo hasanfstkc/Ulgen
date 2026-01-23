@@ -142,6 +142,7 @@ D:\Ulgen\Ulgen.Api\obj\Debug\net10.0\Ulgen.Api.AssemblyInfo.cs
 D:\Ulgen\Ulgen.Api\obj\Debug\net10.0\Ulgen.Api.csproj.CoreCompileInputs.cache
 D:\Ulgen\Ulgen.Api\obj\Debug\net10.0\Ulgen.Api.MvcApplicationPartsAssemblyInfo.cs
 D:\Ulgen\Ulgen.Api\obj\Debug\net10.0\Ulgen.Api.MvcApplicationPartsAssemblyInfo.cache
+D:\Ulgen\Ulgen.Api\obj\Debug\net10.0\Ulgen.Api.sourcelink.json
 D:\Ulgen\Ulgen.Api\obj\Debug\net10.0\rjimswa.dswa.cache.json
 D:\Ulgen\Ulgen.Api\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
 D:\Ulgen\Ulgen.Api\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
@@ -158,3 +159,4 @@ D:\Ulgen\Ulgen.Api\obj\Debug\net10.0\refint\Ulgen.Api.dll
 D:\Ulgen\Ulgen.Api\obj\Debug\net10.0\Ulgen.Api.pdb
 D:\Ulgen\Ulgen.Api\obj\Debug\net10.0\Ulgen.Api.genruntimeconfig.cache
 D:\Ulgen\Ulgen.Api\obj\Debug\net10.0\ref\Ulgen.Api.dll
+D:\Ulgen\Ulgen.Api\bin\Debug\net10.0\Npgsql.DependencyInjection.dll

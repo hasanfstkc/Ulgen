@@ -5,6 +5,7 @@ D:\Ulgen\Ulgen.Core.Domain\obj\Debug\net10.0\Ulgen.Core.Domain.GeneratedMSBuildE
 D:\Ulgen\Ulgen.Core.Domain\obj\Debug\net10.0\Ulgen.Core.Domain.AssemblyInfoInputs.cache
 D:\Ulgen\Ulgen.Core.Domain\obj\Debug\net10.0\Ulgen.Core.Domain.AssemblyInfo.cs
 D:\Ulgen\Ulgen.Core.Domain\obj\Debug\net10.0\Ulgen.Core.Domain.csproj.CoreCompileInputs.cache
+D:\Ulgen\Ulgen.Core.Domain\obj\Debug\net10.0\Ulgen.Core.Domain.sourcelink.json
 D:\Ulgen\Ulgen.Core.Domain\obj\Debug\net10.0\Ulgen.Core.Domain.dll
 D:\Ulgen\Ulgen.Core.Domain\obj\Debug\net10.0\refint\Ulgen.Core.Domain.dll
 D:\Ulgen\Ulgen.Core.Domain\obj\Debug\net10.0\Ulgen.Core.Domain.pdb

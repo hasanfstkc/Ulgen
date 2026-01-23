@@ -11,6 +11,7 @@ namespace Ulgen.Infra.Data.Contexts
         public DbSet<EntityProperty> EntityProperties { get; set; }
         public DbSet<EntityRelation> EntityRelations { get; set; }
         public DbSet<ScrapedData> ScrapedDatas { get; set; }
+        public DbSet<RawLog> RawLogs { get; set; }
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
             modelBuilder.HasPostgresExtension("pg_trgm");

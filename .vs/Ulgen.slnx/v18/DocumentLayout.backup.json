@@ -3,8 +3,8 @@
   "WorkspaceRootPath": "D:\\Ulgen\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{70DEDAE6-0BC7-4283-A5AD-81E3A30C65D4}|Ulgen.Benchmarks\\Ulgen.Benchmarks.csproj|d:\\ulgen\\ulgen.benchmarks\\tokenizerbenchmarks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{70DEDAE6-0BC7-4283-A5AD-81E3A30C65D4}|Ulgen.Benchmarks\\Ulgen.Benchmarks.csproj|solutionrelative:ulgen.benchmarks\\tokenizerbenchmarks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{CE543295-A596-4522-954A-59F958A5817F}|Ulgen.Core.Application\\Ulgen.Core.Application.csproj|d:\\ulgen\\ulgen.core.application\\pipelines\\ingestion\\orchestrators\\fileingestionorchestrator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE543295-A596-4522-954A-59F958A5817F}|Ulgen.Core.Application\\Ulgen.Core.Application.csproj|solutionrelative:ulgen.core.application\\pipelines\\ingestion\\orchestrators\\fileingestionorchestrator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -47,14 +47,14 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "TokenizerBenchmarks.cs",
-              "DocumentMoniker": "D:\\Ulgen\\Ulgen.Benchmarks\\TokenizerBenchmarks.cs",
-              "RelativeDocumentMoniker": "Ulgen.Benchmarks\\TokenizerBenchmarks.cs",
-              "ToolTip": "D:\\Ulgen\\Ulgen.Benchmarks\\TokenizerBenchmarks.cs",
-              "RelativeToolTip": "Ulgen.Benchmarks\\TokenizerBenchmarks.cs",
-              "ViewState": "AgIAABkAAAAAAAAAAAAkwDMAAAAlAAAAAAAAAA==",
+              "Title": "FileIngestionOrchestrator.cs",
+              "DocumentMoniker": "D:\\Ulgen\\Ulgen.Core.Application\\Pipelines\\Ingestion\\Orchestrators\\FileIngestionOrchestrator.cs",
+              "RelativeDocumentMoniker": "Ulgen.Core.Application\\Pipelines\\Ingestion\\Orchestrators\\FileIngestionOrchestrator.cs",
+              "ToolTip": "D:\\Ulgen\\Ulgen.Core.Application\\Pipelines\\Ingestion\\Orchestrators\\FileIngestionOrchestrator.cs",
+              "RelativeToolTip": "Ulgen.Core.Application\\Pipelines\\Ingestion\\Orchestrators\\FileIngestionOrchestrator.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAUwCIAAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-06T19:56:29.86Z",
+              "WhenOpened": "2026-01-23T23:13:10.443Z",
               "EditorCaption": ""
             }
           ]

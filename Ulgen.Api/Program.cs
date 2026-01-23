@@ -22,6 +22,7 @@ builder.Services.AddSingleton<IIngestionRulesProvider>(sp =>
     return new JsonFileIngestionRulesProvider(path);
 });
 builder.Services.AddHostedService<SeedScrapeHostedService>();
+builder.Services.AddHostedService<FileIngestionHostedService>();
 builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();

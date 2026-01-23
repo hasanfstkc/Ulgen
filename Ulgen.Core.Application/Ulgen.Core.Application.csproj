@@ -16,9 +16,4 @@
     <ProjectReference Include="..\Ulgen.Core.Domain\Ulgen.Core.Domain.csproj" />
   </ItemGroup>
 
-  <ItemGroup>
-    <Folder Include="Pipelines\Ingestion\Interfaces\" />
-    <Folder Include="Pipelines\Ingestion\Services\" />
-  </ItemGroup>
-
 </Project>

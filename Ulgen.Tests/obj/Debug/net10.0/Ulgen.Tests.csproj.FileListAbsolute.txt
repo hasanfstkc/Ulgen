@@ -108,6 +108,7 @@ D:\Ulgen\Ulgen.Tests\obj\Debug\net10.0\Ulgen.Tests.GeneratedMSBuildEditorConfig.
 D:\Ulgen\Ulgen.Tests\obj\Debug\net10.0\Ulgen.Tests.AssemblyInfoInputs.cache
 D:\Ulgen\Ulgen.Tests\obj\Debug\net10.0\Ulgen.Tests.AssemblyInfo.cs
 D:\Ulgen\Ulgen.Tests\obj\Debug\net10.0\Ulgen.Tests.csproj.CoreCompileInputs.cache
+D:\Ulgen\Ulgen.Tests\obj\Debug\net10.0\Ulgen.Tests.sourcelink.json
 D:\Ulgen\Ulgen.Tests\obj\Debug\net10.0\Ulgen.Te.CCACFE69.Up2Date
 D:\Ulgen\Ulgen.Tests\obj\Debug\net10.0\Ulgen.Tests.dll
 D:\Ulgen\Ulgen.Tests\obj\Debug\net10.0\refint\Ulgen.Tests.dll
