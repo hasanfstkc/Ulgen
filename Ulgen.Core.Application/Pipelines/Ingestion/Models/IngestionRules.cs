@@ -1,7 +1,5 @@
 ﻿using System.Text.Json.Serialization;
-
 namespace Ulgen.Core.Application.Pipelines.Ingestion.Models;
-
 public sealed record IngestionRules(
     [property: JsonPropertyName("version")] string Version,
     [property: JsonPropertyName("core")] CoreSettings Core,

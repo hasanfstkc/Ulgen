@@ -15,7 +15,7 @@ namespace Ulgen.Core.Application.Services
         public async Task<IngestionRules> GetAsync(CancellationToken ct)
         {
             if (_cache != null) return _cache;
-            if (!File.Exists(_filePath)) throw new FileNotFoundException($"Rules not found at: {_filePath}");
+            if (!File.Exists(_filePath)) throw new FileNotFoundException($"Kurallar Json dosyası şu dosya yolunda bulunamadı: {_filePath}");
             await using var fs = File.OpenRead(_filePath);
             _cache = await JsonSerializer.DeserializeAsync<IngestionRules>(fs, new JsonSerializerOptions
             {
