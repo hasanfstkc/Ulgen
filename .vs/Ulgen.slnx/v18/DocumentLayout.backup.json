@@ -3,8 +3,12 @@
   "WorkspaceRootPath": "D:\\Ulgen\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{CE543295-A596-4522-954A-59F958A5817F}|Ulgen.Core.Application\\Ulgen.Core.Application.csproj|d:\\ulgen\\ulgen.core.application\\pipelines\\ingestion\\orchestrators\\fileingestionorchestrator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CE543295-A596-4522-954A-59F958A5817F}|Ulgen.Core.Application\\Ulgen.Core.Application.csproj|solutionrelative:ulgen.core.application\\pipelines\\ingestion\\orchestrators\\fileingestionorchestrator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{CE543295-A596-4522-954A-59F958A5817F}|Ulgen.Core.Application\\Ulgen.Core.Application.csproj|d:\\ulgen\\ulgen.core.application\\pipelines\\ingestion\\orchestrators\\semanticorchestrator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE543295-A596-4522-954A-59F958A5817F}|Ulgen.Core.Application\\Ulgen.Core.Application.csproj|solutionrelative:ulgen.core.application\\pipelines\\ingestion\\orchestrators\\semanticorchestrator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CE543295-A596-4522-954A-59F958A5817F}|Ulgen.Core.Application\\Ulgen.Core.Application.csproj|d:\\ulgen\\ulgen.core.application\\services\\fasttokenizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CE543295-A596-4522-954A-59F958A5817F}|Ulgen.Core.Application\\Ulgen.Core.Application.csproj|solutionrelative:ulgen.core.application\\services\\fasttokenizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,10 +38,6 @@
             },
             {
               "$type": "Bookmark",
-              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
-            {
-              "$type": "Bookmark",
               "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
             },
             {
@@ -46,15 +46,28 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "FileIngestionOrchestrator.cs",
-              "DocumentMoniker": "D:\\Ulgen\\Ulgen.Core.Application\\Pipelines\\Ingestion\\Orchestrators\\FileIngestionOrchestrator.cs",
-              "RelativeDocumentMoniker": "Ulgen.Core.Application\\Pipelines\\Ingestion\\Orchestrators\\FileIngestionOrchestrator.cs",
-              "ToolTip": "D:\\Ulgen\\Ulgen.Core.Application\\Pipelines\\Ingestion\\Orchestrators\\FileIngestionOrchestrator.cs",
-              "RelativeToolTip": "Ulgen.Core.Application\\Pipelines\\Ingestion\\Orchestrators\\FileIngestionOrchestrator.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAUwCIAAAAUAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "FastTokenizer.cs",
+              "DocumentMoniker": "D:\\Ulgen\\Ulgen.Core.Application\\Services\\FastTokenizer.cs",
+              "RelativeDocumentMoniker": "Ulgen.Core.Application\\Services\\FastTokenizer.cs",
+              "ToolTip": "D:\\Ulgen\\Ulgen.Core.Application\\Services\\FastTokenizer.cs",
+              "RelativeToolTip": "Ulgen.Core.Application\\Services\\FastTokenizer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-23T23:13:10.443Z",
+              "WhenOpened": "2026-03-26T19:51:58.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SemanticOrchestrator.cs",
+              "DocumentMoniker": "D:\\Ulgen\\Ulgen.Core.Application\\Pipelines\\Ingestion\\Orchestrators\\SemanticOrchestrator.cs",
+              "RelativeDocumentMoniker": "Ulgen.Core.Application\\Pipelines\\Ingestion\\Orchestrators\\SemanticOrchestrator.cs",
+              "ToolTip": "D:\\Ulgen\\Ulgen.Core.Application\\Pipelines\\Ingestion\\Orchestrators\\SemanticOrchestrator.cs",
+              "RelativeToolTip": "Ulgen.Core.Application\\Pipelines\\Ingestion\\Orchestrators\\SemanticOrchestrator.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAASwC0AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T19:19:06.489Z",
               "EditorCaption": ""
             }
           ]

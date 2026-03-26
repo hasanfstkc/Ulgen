@@ -1,5 +1,4 @@
 ﻿using Ulgen.Core.Application.Interfaces;
-
 namespace Ulgen.Core.Application.Services
 {
     public sealed class TextSegmenter : ITextSegmenter
@@ -17,7 +16,6 @@ namespace Ulgen.Core.Application.Services
         private readonly IAbbreviationProvider _abbrProvider;
         private static readonly char[] Noktalama = { '.', '!', '?' };
         private int _start;
-
         public SentenceEnumerator(ReadOnlyMemory<char> content, IAbbreviationProvider abbrProvider)
         {
             _content = content;
@@ -25,10 +23,8 @@ namespace Ulgen.Core.Application.Services
             _start = 0;
             Current = default;
         }
-
         public SentenceEnumerator GetEnumerator() => this;
         public ReadOnlyMemory<char> Current { get; private set; }
-
         public bool MoveNext()
         {
             while (_start < _content.Length)
@@ -42,16 +38,12 @@ namespace Ulgen.Core.Application.Services
                     _start = _content.Length;
                     return true;
                 }
-
                 int absoluteTerminatorIndex = _start + terminatorIndex;
-
-                // IsAbbreviation kontrolü (Span üzerinden, 0 allocation)
                 if (IsAbbreviation(_content.Span, _start, absoluteTerminatorIndex))
                 {
                     _start = absoluteTerminatorIndex + 1;
                     continue;
                 }
-
                 int length = (absoluteTerminatorIndex - _start) + 1;
                 Current = _content.Slice(_start, length).Trim();
                 _start = absoluteTerminatorIndex + 1;
@@ -59,7 +51,6 @@ namespace Ulgen.Core.Application.Services
             }
             return false;
         }
-
         private bool IsAbbreviation(ReadOnlySpan<char> span, int start, int termIndex)
         {
             if (span[termIndex] != '.') return false;

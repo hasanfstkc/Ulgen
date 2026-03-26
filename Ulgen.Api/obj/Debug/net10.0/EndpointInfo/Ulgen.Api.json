@@ -16,12 +16,27 @@
           }
         }
       }
+    },
+    "/api/Tests": {
+      "get": {
+        "tags": [
+          "Tests"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
     }
   },
   "components": { },
   "tags": [
     {
       "name": "Entities"
+    },
+    {
+      "name": "Tests"
     }
   ]
 }

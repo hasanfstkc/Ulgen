@@ -27,7 +27,6 @@ public sealed class NpgsqlRawPersister : IRawPersister
         await writer.WriteAsync(payload, ct);
         await writer.CompleteAsync(ct);
     }
-
     public async Task BulkPersistAsync(IEnumerable<RawLog> logs, CancellationToken ct)
     {
         const string copySql = @"COPY ""RawLogs"" (""Id"", ""CreatedAt"", ""UpdatedAt"", ""SourceType"", ""SourcePath"", ""RawPayload"") FROM STDIN (FORMAT BINARY)";

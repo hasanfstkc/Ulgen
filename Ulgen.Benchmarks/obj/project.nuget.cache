@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "EVyKfrjLTtc=",
+  "dgSpecHash": "XqXLWf1CtW4=",
   "success": true,
   "projectFilePath": "D:\\Ulgen\\Ulgen.Benchmarks\\Ulgen.Benchmarks.csproj",
   "expectedPackageFiles": [
@@ -32,6 +32,7 @@
     "C:\\Users\\fstkc\\.nuget\\packages\\microsoft.extensions.primitives\\10.0.1\\microsoft.extensions.primitives.10.0.1.nupkg.sha512",
     "C:\\Users\\fstkc\\.nuget\\packages\\perfolizer\\0.6.1\\perfolizer.0.6.1.nupkg.sha512",
     "C:\\Users\\fstkc\\.nuget\\packages\\pragmastat\\3.2.4\\pragmastat.3.2.4.nupkg.sha512",
+    "C:\\Users\\fstkc\\.nuget\\packages\\sharpziplib\\1.4.2\\sharpziplib.1.4.2.nupkg.sha512",
     "C:\\Users\\fstkc\\.nuget\\packages\\system.codedom\\9.0.5\\system.codedom.9.0.5.nupkg.sha512",
     "C:\\Users\\fstkc\\.nuget\\packages\\system.management\\9.0.5\\system.management.9.0.5.nupkg.sha512",
     "C:\\Users\\fstkc\\.nuget\\packages\\system.reflection.typeextensions\\4.7.0\\system.reflection.typeextensions.4.7.0.nupkg.sha512"

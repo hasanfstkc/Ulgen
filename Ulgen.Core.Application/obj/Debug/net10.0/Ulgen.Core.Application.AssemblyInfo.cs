@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Ulgen.Core.Application")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+13e071e93ce73e9ab8dd7934892ddedaa370752a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5a34f9b25841aa96a67266104ea6c9578f5a3bc6")]
 [assembly: System.Reflection.AssemblyProductAttribute("Ulgen.Core.Application")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Ulgen.Core.Application")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

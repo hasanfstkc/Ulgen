@@ -17,7 +17,6 @@ namespace Ulgen.Core.Application.Pipelines.Ingestion.Orchestrators
             _xmlPipe = xmlPipe;
             _rulesProvider = rulesProvider;
         }
-
         public async Task RunAsync(CancellationToken ct)
         {
             var rules = await _rulesProvider.GetAsync(ct);

@@ -2,7 +2,8 @@
   "version": "1.6",
   "core": {
     "start_when_program_starts": false,
-    "start_when_program_starts_Files": true,
+    "start_when_program_starts_Files": false,
+    "start_when_program_starts_Semantic": true,
     "allowed_languages": [ "tr", "tr-TR", "en", "en-US" ],
     "fallback_first_seen_year": 2000,
     "use_conditional_requests": true
@@ -131,10 +132,10 @@
     ],
     "xmlFiles": [
       {
-        "name": "Wikipedia_Main_Dump",
+        "name": "trwiki-latest-pages-articles.xml",
         "type": "XML_FILE",
-        "path": "/data/dumps/",
-        "pattern": "*.xml",
+        "path": "D:\\data\\dumps",
+        "pattern": "*.bz2",
         "id_pattern": "<id>(\\d+)</id>"
       }
     ]

@@ -1,6 +1,5 @@
 ﻿using Ulgen.Core.Application.Interfaces;
 using Ulgen.Core.Application.Pipelines.Ingestion.Orchestrators;
-
 namespace Ulgen.Api.HostedServices
 {
     public class FileIngestionHostedService : BackgroundService
@@ -23,7 +22,7 @@ namespace Ulgen.Api.HostedServices
                     var rules = await ruleProvider.GetAsync(stoppingToken);
                     if (!rules.Core.StartWhenProgramStartsFiles)
                     {
-                        _logger.LogInformation("Scraper is configured to not start when program starts. Exiting.");
+                        _logger.LogInformation("File Scraper is configured to not start when program starts. Exiting.");
                         return;
                     }
                     var fileOrchestrator = scope.ServiceProvider.GetRequiredService<FileIngestionOrchestrator>();
@@ -33,10 +32,13 @@ namespace Ulgen.Api.HostedServices
                 }
                 catch (Exception ex)
                 {
-                    _logger.LogError(ex, "Scraper error occurred.");
+                    _logger.LogError(ex, "File Scraper error occurred.");
+                }
+                finally
+                {
+                    await Task.Delay(TimeSpan.FromMinutes(5), stoppingToken);
                 }
             }
-            await Task.Delay(TimeSpan.FromMinutes(5), stoppingToken);
         }
     }
 }

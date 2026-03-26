@@ -12,6 +12,7 @@ namespace Ulgen.Core.Application
         public static IServiceCollection AddApplicationServices(this IServiceCollection services)
         {
             services.AddSingleton<ContentHashService>();
+            services.AddScoped<SemanticOrchestrator>();
             services.AddScoped<SeedScrapeOrchestrator>();
             services.AddScoped<FileIngestionOrchestrator>();
             services.AddScoped<FileSourceAdapter>();

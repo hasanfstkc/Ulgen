@@ -24,6 +24,7 @@ namespace Ulgen.Infra.Data
             services.AddScoped<IEntityRelationService, EntityRelationRepository>();
             services.AddScoped<IScrapedDataService, ScrapedDataRepository>();
             services.AddScoped<IRawPersister, NpgsqlRawPersister>();
+            services.AddScoped<IRawLogService, RawLogRepository>();
             return services;
         }
     }

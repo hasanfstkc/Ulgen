@@ -18,7 +18,8 @@ public sealed record CoreSettings(
     [property: JsonPropertyName("fallback_first_seen_year")] int FallbackFirstSeenYear,
     [property: JsonPropertyName("use_conditional_requests")] bool UseConditionalRequests,
     [property: JsonPropertyName("start_when_program_starts")] bool StartWhenProgramStarts,
-    [property: JsonPropertyName("start_when_program_starts_Files")] bool StartWhenProgramStartsFiles
+    [property: JsonPropertyName("start_when_program_starts_Files")] bool StartWhenProgramStartsFiles,
+    [property: JsonPropertyName("start_when_program_starts_Semantic")] bool StartWhenProgramStartsSemantic
 
 );
 public sealed record FormatsSettings(

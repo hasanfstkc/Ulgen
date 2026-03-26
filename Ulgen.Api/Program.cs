@@ -23,6 +23,7 @@ builder.Services.AddSingleton<IIngestionRulesProvider>(sp =>
 });
 builder.Services.AddHostedService<SeedScrapeHostedService>();
 builder.Services.AddHostedService<FileIngestionHostedService>();
+builder.Services.AddHostedService<SematicHostedService>();
 builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
@@ -67,6 +68,7 @@ app.UseSerilogRequestLogging();
 //app.UseHttpLogging();
 app.UseHttpsRedirection();
 app.ConfigureExceptionHandler<Program>(app.Services.GetRequiredService<ILogger<Program>>());
+app.UseSerilogRequestLogging();
 app.UseAuthorization();
 app.MapControllers();
 app.Run();
